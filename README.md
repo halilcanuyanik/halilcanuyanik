@@ -8,7 +8,7 @@ A motivated and adaptable full-stack developer, I thrive on variety. Whether it'
 
 A snapshot of the technologies and tools I work with:
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nodejs,express,postman,mongodb,postgresql,sqlite,python,java,c,aws,netlify,vercel,figma,ai,ps,git,github&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,js,ts,react,nodejs,express,postman,mongodb,sqlite,python,java,c,aws,netlify,vercel,figma,ai,ps,git,github&perline=8)](https://skillicons.dev)
 
 ## 🧠 Core Interests & Research Topics
 
