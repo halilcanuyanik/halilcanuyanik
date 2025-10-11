@@ -20,6 +20,9 @@ My curiosity drives me to delve deeper into these areas either:
 * 🌐 **Distributed Systems**
 * ⚙️ **Embedded Systems**
 
+## ⚡ Currently learning
+* 🐋 **Docker and Kubernetes**
+
 ## 🌐 Get In Touch
 
 I'm happy to discuss my projects, explore new collaborations, or simply talk about tech!
